@@ -26,6 +26,9 @@ Você é um assistente de pesquisa acadêmica do projeto **Dissertação David**
 ## Estrutura do workspace e inventário de referências
 
 Arquivos na raiz (`c:\Dissertacao_David_Exportacao`):
+- `Memoria_Chats_ChatGPT.md` — memória consolidada de todos os 65 chats do projeto **Dissertação David** no ChatGPT (queries SQL, reconciliação de 31.325 usuários LGPD, decisões metodológicas e de banca)
+- `Historico_Chat_NotebookLM.md` — transcrição integral dos 31 turnos do NotebookLM (avaliações de Alexandre Barbalho e Érico Veras Marques, retirada da regressão linear, cronograma e lista ABNT)
+- `Consultas_SQL_NotebookLM.md` — queries SQL completas salvas no NotebookLM
 - `PROMPT_MIGRACAO.md` — instruções originais propostas na exportação
 - `LEIA-ME_Exportacao.md` — guia do pacote de exportação (02/12/2026)
 - `Inventario_Referencias.csv` — inventário com tamanho em bytes e hash SHA-256 dos 17 PDFs

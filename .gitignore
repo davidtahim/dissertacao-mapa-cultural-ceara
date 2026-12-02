@@ -4,6 +4,12 @@
 ~$*.pptx
 *.tmp
 
+# Dumps de banco de dados (grandes / dados sensíveis LGPD)
+*.sql
+*.dump
+*.bak
+*.pgdump
+
 # Arquivos do sistema operacional
 Thumbs.db
 Desktop.ini
