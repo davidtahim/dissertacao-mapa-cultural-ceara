@@ -1,0 +1,10 @@
+# Arquivos temporários do Microsoft Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
