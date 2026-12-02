@@ -14,3 +14,15 @@
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Ferramentas locais (ex.: cloudflared)
+tools/
+
+# Credenciais e variáveis de ambiente (nunca versionar)
+.env
+*credenciais*.json
+*service-account*.json
+*client_secret*.json
+*token*.json
+ga4_credentials/
+.venv/
