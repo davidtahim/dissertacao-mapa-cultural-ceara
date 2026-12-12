@@ -1,0 +1,17 @@
+﻿modo,periodo_inicio,periodo_fim,etapa_num,etapa_nome,dispositivo,usuarios_ativos,pct_etapa_1,taxa_conclusao_pct,abandonos,taxa_abandono_pct
+fechado,2026-10-05,2026-12-05,1,Início/Home,Total,17711,100.0,61.74,6777,38.26
+fechado,2026-10-05,2026-12-05,1,Início/Home,desktop,12012,100.0,57.03,5161,42.97
+fechado,2026-10-05,2026-12-05,1,Início/Home,mobile,5541,100.0,71.95,1554,28.05
+fechado,2026-10-05,2026-12-05,1,Início/Home,tablet,164,100.0,74.39,42,25.61
+fechado,2026-10-05,2026-12-05,2,Oportunidade/Busca,Total,10934,61.74,55.99,4812,44.01
+fechado,2026-10-05,2026-12-05,2,Oportunidade/Busca,desktop,6851,57.03,57.1,2939,42.9
+fechado,2026-10-05,2026-12-05,2,Oportunidade/Busca,mobile,3987,71.95,54.13,1829,45.87
+fechado,2026-10-05,2026-12-05,2,Oportunidade/Busca,tablet,122,74.39,54.1,56,45.9
+fechado,2026-10-05,2026-12-05,3,Autenticação,Total,6122,34.57,67.2,2008,32.8
+fechado,2026-10-05,2026-12-05,3,Autenticação,desktop,3912,32.57,77.63,875,22.37
+fechado,2026-10-05,2026-12-05,3,Autenticação,mobile,2158,38.95,47.96,1123,52.04
+fechado,2026-10-05,2026-12-05,3,Autenticação,tablet,66,40.24,63.64,24,36.36
+fechado,2026-10-05,2026-12-05,4,Inscrição,Total,4114,23.23,,,
+fechado,2026-10-05,2026-12-05,4,Inscrição,desktop,3037,25.28,,,
+fechado,2026-10-05,2026-12-05,4,Inscrição,mobile,1035,18.68,,,
+fechado,2026-10-05,2026-12-05,4,Inscrição,tablet,42,25.61,,,

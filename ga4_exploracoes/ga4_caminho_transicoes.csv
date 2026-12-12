@@ -1,0 +1,43 @@
+﻿periodo_inicio,periodo_fim,etapa,origem,destino,eventos
+2026-10-05,2026-12-05,Etapa +1,session_start,/,35735
+2026-10-05,2026-12-05,Etapa +1,session_start,/autenticacao/,23260
+2026-10-05,2026-12-05,Etapa +1,session_start,/busca/,5654
+2026-10-05,2026-12-05,Etapa +1,session_start,/oportunidade/8450/,1291
+2026-10-05,2026-12-05,Etapa +1,session_start,/oportunidade/8341/,1174
+2026-10-05,2026-12-05,Etapa +1,session_start,Mais 15,146192
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,/autenticacao/,21247
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,/busca/,7774
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,/painel/inscricoes/,347
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,/painel/,134
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,/painel/opportunities/,95
+2026-10-05,2026-12-05,Etapa +2,session_start -> /,Mais 15,1059
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,/painel/,7896
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,/autenticacao/login/,1532
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,/busca/,1168
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,/,1098
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,/painel/inscricoes/,584
+2026-10-05,2026-12-05,Etapa +2,session_start -> /autenticacao/,Mais 15,7804
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,/autenticacao/,981
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,/,746
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,/oportunidade/8341/,50
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,/oportunidade/7407/,49
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,/oportunidade/8435/,44
+2026-10-05,2026-12-05,Etapa +2,session_start -> /busca/,Mais 15,2039
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,/painel/,16707
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,/autenticacao/login/,2334
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,/,651
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,/autenticacao/register/,341
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,/busca/,267
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /autenticacao/,Mais 15,667
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,/,2401
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,/autenticacao/,526
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,/oportunidade/7049/,140
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,/oportunidade/8450/,119
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,/oportunidade/7688/,117
+2026-10-05,2026-12-05,Etapa +3,session_start -> / -> /busca/,Mais 15,3812
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,/painel/inscricoes/,2914
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,/busca/,2674
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,/painel/opportunities/,1182
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,/,530
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,/painel/agentes/,417
+2026-10-05,2026-12-05,Etapa +4,session_start -> / -> /autenticacao/ -> /painel/,Mais 15,8916
