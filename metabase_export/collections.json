@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Trash",
+    "description": null,
+    "slug": "trash",
+    "location": "/",
+    "namespace": null,
+    "archived": false
+  },
+  {
+    "id": 2,
+    "name": "Examples",
+    "description": "Some examples to get started with",
+    "slug": "examples",
+    "location": "/",
+    "namespace": null,
+    "archived": false
+  },
+  {
+    "id": 4,
+    "name": "Coleção pessoal de David Tahim",
+    "description": null,
+    "slug": "colecao_pessoal_de_david_tahim",
+    "location": "/",
+    "namespace": null,
+    "archived": false
+  },
+  {
+    "id": 5,
+    "name": "Mestrado",
+    "description": "Coleção Mestrado importada do BI Secult-CE (Mapas Mirror)",
+    "slug": "mestrado",
+    "location": "/4/",
+    "namespace": null,
+    "archived": false
+  },
+  {
+    "id": 6,
+    "name": "Coleção pessoal de David Tahim Alves Brito",
+    "description": null,
+    "slug": "colecao_pessoal_de_david_tahim_alves_brito",
+    "location": "/",
+    "namespace": null,
+    "archived": false
+  },
+  {
+    "id": 7,
+    "name": "Coleção pessoal de Visitante Mestrado",
+    "description": null,
+    "slug": "colecao_pessoal_de_visitante_mestrado",
+    "location": "/",
+    "namespace": null,
+    "archived": false
+  }
+]

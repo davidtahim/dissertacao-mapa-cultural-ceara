@@ -6,6 +6,7 @@
 
 # Dumps de banco de dados (grandes / dados sensíveis LGPD)
 *.sql
+!metabase_export/**/*.sql
 *.dump
 *.bak
 *.pgdump
